@@ -1,0 +1,1079 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Battleship</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>1100</width>
+      <height>520</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="currentIndex">
+     <number>3</number>
+    </property>
+    <widget class="QWidget" name="loginPage">
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>700</x>
+        <y>190</y>
+        <width>80</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 85, 127, 0.9), stop:1 rgba(200, 50, 100, 0.9));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Password:</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="edtPassword">
+      <property name="geometry">
+       <rect>
+        <x>780</x>
+        <y>190</y>
+        <width>220</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="inputMask">
+       <string/>
+      </property>
+      <property name="echoMode">
+       <enum>QLineEdit::Password</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(100, 150, 200, 0.5);
+    border-radius: 8px;
+    padding: 6px;
+}
+QLineEdit:focus {
+    border: 2px solid rgba(100, 200, 255, 1);
+    background-color: rgb(255, 255, 255);
+}</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>699</x>
+        <y>140</y>
+        <width>81</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 85, 127, 0.9), stop:1 rgba(200, 50, 100, 0.9));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Username:</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSignUp">
+      <property name="geometry">
+       <rect>
+        <x>840</x>
+        <y>280</y>
+        <width>220</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(100, 200, 255, 1), stop:1 rgba(70, 150, 220, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 11pt;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(120, 220, 255, 1), stop:1 rgba(90, 170, 240, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(80, 180, 235, 1), stop:1 rgba(60, 140, 210, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Sign Up</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="edtUsername">
+      <property name="geometry">
+       <rect>
+        <x>780</x>
+        <y>140</y>
+        <width>220</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(100, 150, 200, 0.5);
+    border-radius: 8px;
+    padding: 6px;
+}
+QLineEdit:focus {
+    border: 2px solid rgba(100, 200, 255, 1);
+    background-color: rgb(255, 255, 255);
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSignIn">
+      <property name="geometry">
+       <rect>
+        <x>840</x>
+        <y>240</y>
+        <width>220</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 1), stop:1 rgba(56, 142, 60, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 11pt;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(96, 195, 100, 1), stop:1 rgba(76, 162, 80, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 155, 70, 1), stop:1 rgba(46, 122, 50, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Sign In</string>
+      </property>
+      <property name="default">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="graphicsView">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>-10</y>
+        <width>1111</width>
+        <height>541</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/Pic/8d622b96-1672-11e7-bdb3-d89d6715223c-1024x576.jpg);</string>
+      </property>
+     </widget>
+     <zorder>graphicsView</zorder>
+     <zorder>edtUsername</zorder>
+     <zorder>label_2</zorder>
+     <zorder>edtPassword</zorder>
+     <zorder>label</zorder>
+     <zorder>btnSignUp</zorder>
+     <zorder>btnSignIn</zorder>
+    </widget>
+    <widget class="QWidget" name="mainPage">
+     <widget class="QPushButton" name="btnSignOut">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>290</y>
+        <width>150</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(244, 67, 54, 1), stop:1 rgba(198, 40, 40, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 6px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 87, 74, 1), stop:1 rgba(229, 57, 53, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(229, 57, 53, 1), stop:1 rgba(183, 28, 28, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Sign Out</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnGetUsers">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>50</y>
+        <width>150</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(33, 150, 243, 1), stop:1 rgba(25, 118, 210, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 6px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 165, 245, 1), stop:1 rgba(30, 136, 229, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(25, 118, 210, 1), stop:1 rgba(21, 101, 192, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Refresh</string>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="listWidget">
+      <property name="geometry">
+       <rect>
+        <x>190</x>
+        <y>10</y>
+        <width>500</width>
+        <height>500</height>
+       </rect>
+      </property>
+      <property name="horizontalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <property name="selectionMode">
+       <enum>QAbstractItemView::NoSelection</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QListWidget {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 2px solid rgba(100, 150, 200, 0.3);
+    border-radius: 10px;
+}
+QListWidget::item {
+    border-bottom: 1px solid rgba(200, 200, 200, 0.3);
+    padding: 5px;
+}
+QListWidget::item:hover {
+    background-color: rgba(200, 230, 255, 0.5);
+}</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>710</x>
+        <y>10</y>
+        <width>370</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 193, 7, 0.9), stop:1 rgba(255, 152, 0, 0.9));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>History</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtUsername">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>10</y>
+        <width>150</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 152, 0, 0.9), stop:1 rgba(255, 111, 0, 0.9));
+color: rgb(255, 255, 255);
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Username</string>
+      </property>
+      <property name="textFormat">
+       <enum>Qt::AutoText</enum>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="listWidgetHistory">
+      <property name="geometry">
+       <rect>
+        <x>710</x>
+        <y>40</y>
+        <width>370</width>
+        <height>470</height>
+       </rect>
+      </property>
+      <property name="selectionMode">
+       <enum>QAbstractItemView::NoSelection</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QListWidget {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 2px solid rgba(255, 193, 7, 0.3);
+    border-radius: 10px;
+}
+QListWidget::item {
+    border-bottom: 1px solid rgba(200, 200, 200, 0.3);
+    padding: 5px;
+}
+QListWidget::item:hover {
+    background-color: rgba(255, 243, 200, 0.5);
+}</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnQuickMatch">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>110</y>
+        <width>150</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 1), stop:1 rgba(56, 142, 60, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 6px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(96, 195, 100, 1), stop:1 rgba(76, 162, 80, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 155, 70, 1), stop:1 rgba(46, 122, 50, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Quick Match</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnShowRank">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>170</y>
+        <width>150</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(156, 39, 176, 1), stop:1 rgba(123, 31, 162, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 6px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(171, 71, 188, 1), stop:1 rgba(142, 36, 170, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(142, 36, 170, 1), stop:1 rgba(106, 27, 154, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Show Rank</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnPlayWithBot">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>230</y>
+        <width>150</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 152, 0, 1), stop:1 rgba(245, 124, 0, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 6px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 183, 77, 1), stop:1 rgba(255, 152, 0, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(245, 124, 0, 1), stop:1 rgba(230, 81, 0, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Play with bot</string>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="graphicsView_2">
+      <property name="geometry">
+       <rect>
+        <x>0</x>
+        <y>-10</y>
+        <width>1111</width>
+        <height>551</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/Pic/8d622b96-1672-11e7-bdb3-d89d6715223c-1024x576.jpg);</string>
+      </property>
+     </widget>
+     <zorder>graphicsView_2</zorder>
+     <zorder>btnSignOut</zorder>
+     <zorder>btnGetUsers</zorder>
+     <zorder>listWidget</zorder>
+     <zorder>label_5</zorder>
+     <zorder>txtUsername</zorder>
+     <zorder>listWidgetHistory</zorder>
+     <zorder>btnQuickMatch</zorder>
+     <zorder>btnShowRank</zorder>
+     <zorder>btnPlayWithBot</zorder>
+    </widget>
+    <widget class="QWidget" name="matchPage">
+     <widget class="QGraphicsView" name="myView">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>90</y>
+        <width>380</width>
+        <height>380</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="enemyView">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>90</y>
+        <width>380</width>
+        <height>380</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>50</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>11</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 0.9), stop:1 rgba(56, 142, 60, 0.9));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Your board</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>50</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>11</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(244, 67, 54, 0.9), stop:1 rgba(198, 40, 40, 0.9));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Enemy board</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtStatus">
+      <property name="geometry">
+       <rect>
+        <x>250</x>
+        <y>20</y>
+        <width>600</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>11</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(63, 81, 181, 0.9), stop:1 rgba(48, 63, 159, 0.9));
+border: none;
+border-radius: 10px;
+padding: 8px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Status</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnOk">
+      <property name="geometry">
+       <rect>
+        <x>460</x>
+        <y>90</y>
+        <width>180</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 1), stop:1 rgba(56, 142, 60, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 11pt;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(96, 195, 100, 1), stop:1 rgba(76, 162, 80, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 155, 70, 1), stop:1 rgba(46, 122, 50, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>OK</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtMe">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>480</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 0.85), stop:1 rgba(56, 142, 60, 0.85));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtEnemy">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>480</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(244, 67, 54, 0.85), stop:1 rgba(198, 40, 40, 0.85));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>TextLabel</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSurrender">
+      <property name="geometry">
+       <rect>
+        <x>460</x>
+        <y>440</y>
+        <width>180</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(244, 67, 54, 1), stop:1 rgba(198, 40, 40, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 11pt;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 87, 74, 1), stop:1 rgba(229, 57, 53, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(229, 57, 53, 1), stop:1 rgba(183, 28, 28, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Surrender</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="chattxt">
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>399</y>
+        <width>261</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPlainTextEdit {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 2px solid rgba(100, 150, 200, 0.5);
+    border-radius: 8px;
+    padding: 5px;
+}
+QPlainTextEdit:focus {
+    border: 2px solid rgba(100, 200, 255, 1);
+}</string>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="listchat">
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>130</y>
+        <width>261</width>
+        <height>261</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QListWidget {
+    background-color: rgba(255, 255, 255, 0.85);
+    border: 2px solid rgba(100, 150, 200, 0.3);
+    border-radius: 10px;
+}
+QListWidget::item {
+    border-bottom: 1px solid rgba(200, 200, 200, 0.3);
+    padding: 5px;
+}
+QListWidget::item:hover {
+    background-color: rgba(200, 230, 255, 0.5);
+}</string>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="graphicsView_3">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>-9</y>
+        <width>1121</width>
+        <height>541</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/Pic/8d622b96-1672-11e7-bdb3-d89d6715223c-1024x576.jpg);</string>
+      </property>
+     </widget>
+     <zorder>graphicsView_3</zorder>
+     <zorder>myView</zorder>
+     <zorder>enemyView</zorder>
+     <zorder>label_3</zorder>
+     <zorder>label_4</zorder>
+     <zorder>txtStatus</zorder>
+     <zorder>btnOk</zorder>
+     <zorder>txtMe</zorder>
+     <zorder>txtEnemy</zorder>
+     <zorder>btnSurrender</zorder>
+     <zorder>chattxt</zorder>
+     <zorder>listchat</zorder>
+    </widget>
+    <widget class="QWidget" name="replayPage">
+     <widget class="QGraphicsView" name="player1View">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>90</y>
+        <width>380</width>
+        <height>380</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="player2View">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>90</y>
+        <width>380</width>
+        <height>380</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtPlayer1">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>480</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(76, 175, 80, 0.85), stop:1 rgba(56, 142, 60, 0.85));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Player1's board</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtPlayer2">
+      <property name="geometry">
+       <rect>
+        <x>690</x>
+        <y>480</y>
+        <width>380</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(244, 67, 54, 0.85), stop:1 rgba(198, 40, 40, 0.85));
+border: none;
+border-radius: 8px;
+padding: 5px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Player2's board</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnExit">
+      <property name="geometry">
+       <rect>
+        <x>440</x>
+        <y>430</y>
+        <width>220</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(158, 158, 158, 1), stop:1 rgba(97, 97, 97, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 12px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 11pt;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(189, 189, 189, 1), stop:1 rgba(117, 117, 117, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(117, 117, 117, 1), stop:1 rgba(66, 66, 66, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Exit</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnPrev">
+      <property name="geometry">
+       <rect>
+        <x>440</x>
+        <y>90</y>
+        <width>100</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(33, 150, 243, 1), stop:1 rgba(25, 118, 210, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 165, 245, 1), stop:1 rgba(30, 136, 229, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(25, 118, 210, 1), stop:1 rgba(21, 101, 192, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Prev</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnNext">
+      <property name="geometry">
+       <rect>
+        <x>560</x>
+        <y>90</y>
+        <width>100</width>
+        <height>40</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>10</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(33, 150, 243, 1), stop:1 rgba(25, 118, 210, 1));
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 10px;
+    padding: 8px;
+    font-weight: bold;
+}
+QPushButton:hover {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(66, 165, 245, 1), stop:1 rgba(30, 136, 229, 1));
+}
+QPushButton:pressed {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(25, 118, 210, 1), stop:1 rgba(21, 101, 192, 1));
+}</string>
+      </property>
+      <property name="text">
+       <string>Next</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="txtReplayStatus">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>20</y>
+        <width>480</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>11</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: rgb(255, 255, 255);
+background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(255, 193, 7, 0.9), stop:1 rgba(255, 152, 0, 0.9));
+border: none;
+border-radius: 10px;
+padding: 8px;
+font-weight: bold;</string>
+      </property>
+      <property name="text">
+       <string>Replay status</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QGraphicsView" name="graphicsView_4">
+      <property name="geometry">
+       <rect>
+        <x>-20</x>
+        <y>1</y>
+        <width>1121</width>
+        <height>531</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-image: url(:/Pic/8d622b96-1672-11e7-bdb3-d89d6715223c-1024x576.jpg);</string>
+      </property>
+     </widget>
+     <zorder>graphicsView_4</zorder>
+     <zorder>player1View</zorder>
+     <zorder>player2View</zorder>
+     <zorder>txtPlayer1</zorder>
+     <zorder>txtPlayer2</zorder>
+     <zorder>btnExit</zorder>
+     <zorder>btnPrev</zorder>
+     <zorder>btnNext</zorder>
+     <zorder>txtReplayStatus</zorder>
+    </widget>
+   </widget>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>edtUsername</tabstop>
+  <tabstop>edtPassword</tabstop>
+  <tabstop>btnSignIn</tabstop>
+  <tabstop>btnSignUp</tabstop>
+  <tabstop>btnSignOut</tabstop>
+  <tabstop>btnGetUsers</tabstop>
+ </tabstops>
+ <resources>
+  <include location="Pic.qrc"/>
+ </resources>
+ <connections/>
+</ui>
